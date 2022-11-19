@@ -1,11 +1,10 @@
 ## 使用方法
 ### 配置
-* 用git下载xunmengshe/DiffSinger仓库，切换至server-refactor分支
+* 用git下载[xunmengshe/DiffSinger仓库](https://github.com/xunmengshe/DiffSinger)，切换至server-refactor分支
 * 配置Diffsinger环境之后，在该环境下安装服务器所需要的依赖库：`pip install -r requirements_server.txt`
 * 下载`0814_opencpop_500k（修复无参音素）`、`0102_xiaoma_pe`、`0109_hifigan_bigpopcs_hop128`三个压缩包，解压到源代码仓库目录下的`checkpoints`文件夹
 <img width="473" alt="image" src="https://user-images.githubusercontent.com/54425948/202857513-62c61413-6d20-423b-831e-1e52b0346290.png">
 
-* 打开`0814_opencpop_500k（修复无参音素）`里面的
 * 前往[OpenUTAU官方网站](http://www.openutau.com/)下载最新版OpenUTAU
 * 下载[OpenUTAU歌手](https://github.com/xunmengshe/DiffSinger/releases)，将压缩包拖入OpenUTAU界面
 ** 目前的OpenUTAU歌手仅仅是一个占位符，并不包含模型数据。目前的Diffsinger从源代码目录下加载模型数据。歌手的打包格式将在以后确定。
